@@ -10,7 +10,9 @@ jobs:
           distribution: temurin
           java-version: 25
       - run: sh gradlew build
+        working-directory: koordsaver-26.2/koordsaver
       - uses: actions/upload-artifact@v4
         with:
           name: koordsaver
-          path: build/libs/*.jar
+          path: koordsaver-26.2/koordsaver/build/libs/*.jar
+          
